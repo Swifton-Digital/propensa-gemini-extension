@@ -1,0 +1,11 @@
+{
+  "name": "propensa",
+  "version": "1.0.0",
+  "description": "Propensa commercial real estate CRM for brokers: work with your properties, clients, deals, leases, milestones, follow-ups, and commissions from Gemini CLI.",
+  "mcpServers": {
+    "propensa": {
+      "url": "https://www.propensa.com/api/mcp/mcp",
+      "type": "http"
+    }
+  }
+}
