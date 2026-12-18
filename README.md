@@ -12,7 +12,7 @@ The server runs at Propensa. There is nothing to install or run locally.
 
 ## Install
 
-    gemini extensions install https://github.com/Swifton-Digital/propensa-gemini-extension
+    gemini extensions install https://github.com/swifton-digital/propensa-gemini-extension
 
 Restart Gemini CLI after installing. When the Propensa server connects, sign in with your Propensa account and approve the permissions.
 
