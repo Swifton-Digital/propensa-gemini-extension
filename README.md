@@ -1,6 +1,6 @@
 # Propensa for Gemini CLI
 
-[Propensa](https://www.propensa.com) is a commercial real estate CRM for brokers. This Gemini CLI extension connects Gemini CLI to Propensa's hosted MCP server, so Gemini can work directly in your Propensa account: properties, clients, leases, deals, milestones, follow-ups, and commissions.
+[Propensa](https://www.propensa.com) is a commercial real estate CRM for brokers (CRE CRM). This Gemini CLI extension connects Gemini CLI to Propensa's hosted MCP server, so Gemini can work directly in your Propensa account: properties, clients, leases, deals, milestones, follow-ups, and commissions.
 
 The server runs at Propensa. There is nothing to install or run locally.
 
